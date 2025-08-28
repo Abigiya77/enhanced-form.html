@@ -1,0 +1,209 @@
+Unconditional love, [28/08/2025 14:27]
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Responsive Enhanced HTML5 form with semantic layout, lists, tables, and media.">
+    <title>Enhanced Responsive Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0 20px;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+        }
+        header, main, footer {
+            margin-bottom: 30px;
+        }
+        h1, h2 {
+            color: #333;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-bottom: 20px;
+            background-color: #fff;
+        }
+        table, th, td {
+            border: 1px solid #ccc;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+        form {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        input, select, textarea, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            box-sizing: border-box;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 1rem;
+        }
+        button {
+            background-color: #0066cc;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #004a99;
+        }
+        img, video {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+        figure {
+            margin: 0 0 20px 0;
+        }
+        figcaption {
+            text-align: center;
+            font-size: 0.9rem;
+            color: #555;
+        }
+        /* Responsive layout */
+        @media (min-width: 768px) {
+            main {
+                display: flex;
+                flex-direction: column;
+                gap: 30px;
+            }
+            section {
+                margin-bottom: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Our Enhanced Responsive Form Page</h1>
+        <p>This page demonstrates semantic HTML, lists, tables, media, and a fully responsive HTML5 form with validation.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Favorite Activities</h2>
+            <ul>
+                <li>Reading books</li>
+                <li>Traveling</li>
+                <li>Cooking</li>
+                <li>Programming</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Sample Data Table</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Age</th>
+                        <th>City</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Alice</td>
+                        <td>25</td>
+                        <td>Addis Ababa</td>
+                    </tr>
+                    <tr>
+                        <td>Bob</td>
+                        <td>30</td>
+                        <td>Gondar</td>
+                    </tr>
+                    <tr>
+                        <td>Charlie</td>
+                        <td>22</td>
+                        <td>Hawassa</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Media Section</h2>
+
+Unconditional love, [28/08/2025 14:27]
+<figure>
+                <img src="https://via.placeholder.com/600x300" alt="Placeholder Image">
+                <figcaption>Sample Image</figcaption>
+            </figure>
+            <figure>
+                <video controls>
+                    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                    Your browser does not support HTML5 video.
+                </video>
+                <figcaption>Sample Video</figcaption>
+            </figure>
+        </section>
+
+        <section>
+            <h2>Contact Form</h2>
+            <form action="#" method="post">
+                <label for="fullname">Full Name *</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required autocomplete="name">
+
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required autocomplete="email">
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+251 9XXXXXXXX" pattern="\+251[0-9]{9}" title="Enter Ethiopian phone number starting with +251">
+
+                <label for="birthdate">Date of Birth *</label>
+                <input type="date" id="birthdate" name="birthdate" required>
+
+                <label for="gender">Gender *</label>
+                <select id="gender" name="gender" required>
+                    <option value="">Select gender</option>
+                    <option value="female">Female</option>
+                    <option value="male">Male</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <label for="bio">Short Bio</label>
+                <textarea id="bio" name="bio" rows="4" placeholder="Tell us a bit about yourself"></textarea>
+
+                <label for="username">Username (readonly)</label>
+                <input type="text" id="username" name="username" value="user123" readonly>
+
+                <label>
+                    <input type="checkbox" name="subscribe">
+                    Subscribe to newsletter
+                </label>
+
+                <label>
+                    <input type="radio" name="membership" value="free" required>
+                    Free Membership
+                </label>
+                <label>
+                    <input type="radio" name="membership" value="premium">
+                    Premium Membership
+                </label>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Enhanced Responsive Form Example. All rights reserved.</p>
+    </footer>
+</body>
+</html>
