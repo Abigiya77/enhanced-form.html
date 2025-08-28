@@ -29,4 +29,4 @@ This project is a fully responsive, semantic HTML5 page that demonstrates the fo
 ## Credits
 - Placeholder image: [via.placeholder.com](https://via.placeholder.com/)  
 - Sample video: [W3Schools](https://www.w3schools.com/html/html5_video.asp)
-- 
+  
